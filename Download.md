@@ -1,4 +1,4 @@
-Uses limit and offset like Collection. Resources available :dataset.
+Uses limit and offset like [Collection](collection of resources). Resources available :dataset.
 
 ```ruby
 p = Puree::Download.new
