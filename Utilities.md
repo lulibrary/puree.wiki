@@ -1,5 +1,3 @@
-## Utilities
-
 #### Convert date to ISO 8601 format
 
 ```ruby
