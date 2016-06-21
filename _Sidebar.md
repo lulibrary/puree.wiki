@@ -14,5 +14,4 @@
 - [Performance](Performance)
 - [API coverage](API coverage)
 - Download
-- Server
 - [Utilities](Utilities)
