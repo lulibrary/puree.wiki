@@ -1,3 +1,11 @@
+Uses limit and offset like Collection. Resources available :dataset.
+
+```ruby
+p = Puree::Download.new
+metadata = p.find resource: :dataset,
+                  limit:    1000
+```
+
 An array of hashes, where each hash is a resource.
 
 ```ruby
