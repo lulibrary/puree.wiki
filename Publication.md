@@ -29,6 +29,7 @@ An array of involved persons, each one in the same format as [Dataset person](da
 
 #### status
 An array of stages with their dates.
+```ruby
 [
   {
     "stage": "E-pub ahead of print",
@@ -47,3 +48,4 @@ An array of stages with their dates.
     }
   }
 ]
+```
