@@ -1,4 +1,5 @@
-- Home
+- [Home](Home)
+- Configuration
 - Data structures
   - Dataset
   - Event
@@ -6,3 +7,10 @@
   - Performance
   - Project
   - Publication
+- Utilities
+- API coverage
+- Getting metadata
+  - Single resource
+  - Collection
+- Download
+- Server
