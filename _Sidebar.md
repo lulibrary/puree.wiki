@@ -3,7 +3,7 @@
 - [Configuration](Configuration)
 - Data structures
   - [Dataset](Dataset)
-  - Event
+  - [Event](Event)
   - [Organisation](Organisation)
   - [Project](Project)
   - [Publication](Publication)
