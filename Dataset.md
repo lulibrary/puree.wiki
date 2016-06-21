@@ -1,5 +1,5 @@
 #### associated
-TO DO
+Combines [project](#project) and [publication](#publication).
 
 #### available
 Date made available. If year is present, month and day will have data or an empty string.
