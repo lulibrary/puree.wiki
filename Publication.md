@@ -1,5 +1,11 @@
 #### event
-TO DO
+The associated event.
+```ruby
+{
+  "uuid" => "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx",
+  "title" => "Interesting event title"
+}
+```
 
 #### file
 An array of files.
