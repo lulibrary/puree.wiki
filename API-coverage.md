@@ -1,10 +1,10 @@
-Version
+## Version
 
 ```ruby
 5.5.1
 ```
 
-Resource metadata
+## Resource metadata
 
 ```ruby
 :dataset
@@ -15,7 +15,7 @@ Resource metadata
 :publication
 ```
 
-Collections
+## Collections
 
 ```ruby
 :dataset
@@ -28,7 +28,7 @@ Collections
 :publisher
 ```
 
-Other metadata
+## Other metadata
 
 ```ruby
 :download
