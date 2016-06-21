@@ -2,7 +2,7 @@
 Figures show how long it takes for the metadata to be fetched from Pure, parsed and made available in hash form.
 
 | Resource     | Qty | Time (secs) |
-|--------------|-----|-------------|
+|--------------|----:|------------:|
 | Dataset      |   1 |    0.076980 |
 |              | 100 |    9.742386 |
 | Event        |   1 |    0.047119 |
