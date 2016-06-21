@@ -1,5 +1,5 @@
 #### organisation
-TO DO
+An array of involved organisations, each one in the same format as [owner](#owner).
 
 #### owner
 Organisation responsible.
