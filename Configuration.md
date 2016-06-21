@@ -1,4 +1,4 @@
-Set the endpoint for Pure (e.g. `http://www.example.com/ws/rest`) and the authentication credentials. Basic authentication is off by default and must be turned on explicitly using a parameter.
+Set the endpoint for Pure (e.g. `http://www.example.com/ws/rest`) and the authentication credentials. Basic authentication is off by default and must be turned on explicitly with a parameter.
 
 ```ruby
 
