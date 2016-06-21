@@ -11,6 +11,6 @@
 - [API coverage](API coverage)
 - Getting metadata
   - [Single resource](Single resource)
-  - [Collection](Collection)
+  - [Collection](Collection of resources)
 - Download
 - Server
