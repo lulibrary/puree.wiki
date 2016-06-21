@@ -13,7 +13,7 @@ Organisation responsible.
 ```
 
 #### person
-TO DO
+An array of involved persons, each one in the same format as [Dataset person](dataset#person).
 
 #### temporal
 ```ruby
