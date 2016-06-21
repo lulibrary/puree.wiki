@@ -1,6 +1,4 @@
-Figures show how long it takes for the metadata 
-to be fetched from Pure, parsed and made 
-available in hash form.
+Figures show how long it takes for the metadata to be fetched from Pure, parsed and made available in hash form.
 
 | Resource     | Qty | Time (secs) |
 |--------------|----:|------------:|
