@@ -1,4 +1,3 @@
-# API coverage
 Version
 
 ```ruby
