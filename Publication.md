@@ -1,3 +1,6 @@
+#### event
+TO DO
+
 #### file
 An array of files.
 
@@ -11,3 +14,12 @@ An array of files.
   },
 ]
 ```
+
+#### organisation
+TO DO
+
+#### person
+TO DO
+
+#### status
+TO DO
