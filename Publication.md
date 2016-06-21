@@ -22,7 +22,7 @@ An array of files.
 ```
 
 #### organisation
-TO DO
+An array of involved organisations, each one in the same format as [Dataset owner](dataset#owner).
 
 #### person
 TO DO
