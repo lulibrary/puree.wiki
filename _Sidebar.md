@@ -13,5 +13,5 @@
   - Publisher
 - [Performance](Performance)
 - [API coverage](API coverage)
-- Download
+- [Download](Download)
 - [Utilities](Utilities)
