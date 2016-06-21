@@ -1,5 +1,5 @@
 - [Home](Home)
-- Configuration
+- [Configuration](Configuration)
 - Data structures
   - Dataset
   - Event
