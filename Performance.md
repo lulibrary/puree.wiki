@@ -1,7 +1,7 @@
 # Performance
 Figures show how long it takes for the metadata to be fetched from Pure, parsed and made available in hash form. Version 0.15.0.
 
-```ruby
+`
 Resource      Qty  Time (secs)
 ------------  ---  -----------
 Dataset         1     0.076980
@@ -16,4 +16,4 @@ Project         1     1.011571
               100   172.462214
 Publication     1     0.246933
               100    25.534645
-```
+`
