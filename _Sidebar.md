@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Configuration](Configuration)
-- Getting metadata
-  - [Single resource](Single resource)
+- Getting resource metadata
+  - [Single](Single resource)
   - [Collection](Collection of resources)
 - Metadata data structures
   - [Dataset](Dataset)
