@@ -1,3 +1,6 @@
+#### associated
+TO DO
+
 #### available
 Date made available. If year is present, month and day will have data or an empty string.
 
@@ -28,6 +31,12 @@ An array of files.
 ]
 ```
 
+#### geographical
+TO DO
+
+#### keyword
+TO DO
+
 #### link
 An array of links.
 
@@ -39,6 +48,9 @@ An array of links.
   },
 ]
 ```
+
+#### organisation
+TO DO
 
 #### owner
 Organisation responsible.
