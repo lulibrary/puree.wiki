@@ -14,7 +14,7 @@ An array of addresses.
 ```
 
 #### organisation
-An array of involved organisations, each one in the same format as [parent](#parent).
+An array of associated organisations, each one in the same format as [parent](#parent).
 
 #### parent
 Parent organisation.
