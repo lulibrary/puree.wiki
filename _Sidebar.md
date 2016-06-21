@@ -1,10 +1,10 @@
 - [Home](Home)
+- [Performance](Performance)
 - [Configuration](Configuration)
 - Data structures
   - [Dataset](Dataset)
   - Event
   - [Organisation](Organisation)
-  - [Performance](Performance)
   - [Project](Project)
   - [Publication](Publication)
 - [Utilities](Utilities)
