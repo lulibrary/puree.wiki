@@ -1,0 +1,26 @@
+#### owner
+Organisation responsible.
+
+```ruby
+{
+  "uuid" => "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx",
+  "name" => "Institute for the Arts",
+  "type" => "Department"
+}
+```
+
+#### temporal
+```ruby
+{
+  "temporal" => {
+    "expected" => {
+      "start" => "2016-03-01Z",
+      "end" => "2018-02-28Z"
+    },
+    "actual" => {
+      "start" => "2016-03-01Z",
+      "end" => ""
+    }
+  }
+}
+```
