@@ -12,5 +12,4 @@ metadata =  c.find limit:          50,            # optional, default 20, no max
                    modified_end:   '2016-01-31'   # optional
 
 Get just the UUIDs
-
 `full: false`
