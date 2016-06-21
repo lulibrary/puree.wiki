@@ -1,3 +1,8 @@
 - Home
 - Data structures
   - Dataset
+  - Event
+  - Organisation
+  - Performance
+  - Project
+  - Publication
