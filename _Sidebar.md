@@ -1,16 +1,16 @@
 - [Home](Home)
 - [Configuration](Configuration)
 - Data structures
-  - Dataset
-  - Event
-  - Organisation
-  - Performance
-  - Project
-  - Publication
-- Utilities
-- API coverage
+  - [Dataset](Dataset)
+  - [Event](Event)
+  - [Organisation](Organisation)
+  - [Performance](Performance)
+  - [Project](Project)
+  - [Publication](Publication)
+- [Utilities](Utilities)
+- [API coverage](API coverage)
 - Getting metadata
-  - Single resource
-  - Collection
+  - [Single resource](Single resource)
+  - [Collection](Collection)
 - Download
 - Server
