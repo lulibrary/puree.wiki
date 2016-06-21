@@ -25,7 +25,7 @@ An array of files.
 An array of involved organisations, each one in the same format as [Dataset owner](dataset#owner).
 
 #### person
-TO DO
+An array of involved persons, each one in the same format as [Dataset person](dataset#person).
 
 #### status
 TO DO
