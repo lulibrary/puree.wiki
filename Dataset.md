@@ -31,12 +31,6 @@ An array of files.
 ]
 ```
 
-#### geographical
-TO DO
-
-#### keyword
-TO DO
-
 #### link
 An array of links.
 
