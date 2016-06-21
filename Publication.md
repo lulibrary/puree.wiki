@@ -28,4 +28,22 @@ An array of involved organisations, each one in the same format as [Dataset owne
 An array of involved persons, each one in the same format as [Dataset person](dataset#person).
 
 #### status
-TO DO
+An array of stages with their dates.
+[
+  {
+    "stage": "E-pub ahead of print",
+    "date": {
+      "year": "2016",
+      "month": "6",
+      "day": "17"
+    }
+  },
+  {
+    "stage": "Published",
+    "date": {
+      "year": "2016",
+      "month": "6",
+      "day": ""
+    }
+  }
+]
