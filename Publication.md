@@ -3,7 +3,7 @@ The associated event.
 ```ruby
 {
   "uuid" => "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx",
-  "title" => "Interesting event title"
+  "title" => "An interesting event title"
 }
 ```
 
