@@ -1,3 +1,6 @@
+#### organisation
+TO DO
+
 #### owner
 Organisation responsible.
 
@@ -8,6 +11,9 @@ Organisation responsible.
   "type" => "Department"
 }
 ```
+
+#### person
+TO DO
 
 #### temporal
 ```ruby
