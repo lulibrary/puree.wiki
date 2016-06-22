@@ -11,12 +11,13 @@ If your version of Pur&#233;e is less than 0.15.0, you should consider updating 
 
 |Resource|Qty|Time (secs)|
 |---|---:|---:|
-|Dataset|91|7.670|
-|Event|100|3.661|
-|Organisation|100|4.504|
-|Person|100|6.640|
-|Project|100|132.154|
-|Publication|100|21.314|
+|Dataset|91|6.461|
+|Event|100|3.366|
+|Organisation|100|4.533|
+|Person|100|6.599|
+|Project|100|113.156|
+|Publication|100|21.547|
+
 
 ---
 
