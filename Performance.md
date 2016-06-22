@@ -18,22 +18,3 @@ If your version of Pur&#233;e is less than 0.15.0, you should consider updating 
 |Project|100|113.156|
 |Publication|100|21.547|
 
-
----
-
-|System|Version|
-|---|---:|
-|Pur&#233;e|0.15.0|
-|Pure|5.5.1|
-
-|Resource|Qty|Time (secs)|
-|---|---:|---:|
-|Dataset|91|9.742|
-|Event|100|8.977|
-|Organisation|100|6.388|
-|Person|100|8.277|
-|Project|100|172.462|
-|Publication|100|25.535|
-
----
-
