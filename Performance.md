@@ -1,5 +1,7 @@
 Figures show how long it takes for the metadata to be fetched from Pure, parsed and made available in hash form.
+
 ---
+
 Puree 0.15.0.
 Pure 5.5.1
 | Resource     | Qty | Time (secs) |
@@ -16,4 +18,5 @@ Pure 5.5.1
 |              | 100 |  172.462214 |
 | Publication  |   1 |    0.246933 |
 |              | 100 |   25.534645 |
+
 ---
