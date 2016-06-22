@@ -9,12 +9,12 @@ Figures show how long it takes for the metadata to be fetched from Pure, parsed 
 
 |Resource|Qty|Time (secs)|
 |---|---:|---:|
-|Dataset|91|7.669611709|
-|Event|100|3.661094216|
-|Organisation|100|4.503931318|
-|Person|100|6.639650255|
-|Project|100|132.153669649|
-|Publication|100|21.314215135|
+|Dataset|91|7.670|
+|Event|100|3.661|
+|Organisation|100|4.504|
+|Person|100|6.640|
+|Project|100|132.154|
+|Publication|100|21.314|
 
 ---
 
@@ -25,12 +25,12 @@ Figures show how long it takes for the metadata to be fetched from Pure, parsed 
 
 |Resource|Qty|Time (secs)|
 |---|---:|---:|
-|Dataset|91|9.742386|
-|Event|100|8.977416|
-|Organisation|100|    6.387918|
-|Person|100|8.277361|
-|Project|100|172.462214|
-|Publication|100|25.534645|
+|Dataset|91|9.742|
+|Event|100|8.977|
+|Organisation|100|6.388|
+|Person|100|8.277|
+|Project|100|172.462|
+|Publication|100|25.535|
 
 ---
 
