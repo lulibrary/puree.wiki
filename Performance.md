@@ -1,14 +1,3 @@
-|Resource|Qty|Time (secs)|
-|-|-:|-:|
-|Dataset|1|0.093463472|
-|Event|1|0.071504598|
-|Organisation|1|0.069466373|
-|Person|1|0.08297069|
-|Project|1|0.165953891|
-|Publication|1|0.289903818|
-
-
-
 Figures show how long it takes for the metadata to be fetched from Pure, parsed and made available in hash form.
 
 ---
