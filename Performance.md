@@ -4,6 +4,22 @@ Figures show how long it takes for the metadata to be fetched from Pure, parsed 
 | System     | Version |
 |------------|--------:|
 | Pur&#233;e | 0.15.0  |
+| Pure       | 5.5.3   |
+
+| Resource     | Qty | Time (secs) |
+|--------------|----:|------------:|
+| Dataset      |  91 |    6.449913954 |
+| Event             | 100 |    3.51216775 |
+| Organisation             | 100 |    4.629532082 |
+| Person             | 100 |    6.409011955 |
+|   Project           | 100 |  112.786623426 |
+|   Publication           | 100 |   20.967590644 |
+
+---
+
+| System     | Version |
+|------------|--------:|
+| Pur&#233;e | 0.15.0  |
 | Pure       | 5.5.1   |
 
 | Resource     | Qty | Time (secs) |
