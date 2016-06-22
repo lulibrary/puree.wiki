@@ -1,10 +1,10 @@
 Figures show how long it takes for the metadata to be fetched from Pure, parsed and made available in hash form.
 
 ---
-| System | Version |
-|--------|--------:|
-| Puree  | 0.15.0  |
-| Pure   | 5.5.1   |
+| System     | Version |
+|------------|--------:|
+| Puree      | 0.15.0  |
+| Pur&#233;e | 5.5.1   |
 
 | Resource     | Qty | Time (secs) |
 |--------------|----:|------------:|
