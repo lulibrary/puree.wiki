@@ -9,7 +9,7 @@ Figures show how long it takes for the metadata to be fetched from Pure, parsed 
 | Resource     | Qty | Time (secs) |
 |--------------|----:|------------:|
 | Dataset      |   1 |    0.076980 |
-|              | 100 |    9.742386 |
+|              |  91 |    9.742386 |
 | Event        |   1 |    0.047119 |
 |              | 100 |    8.977416 |
 | Organisation |   1 |    0.083430 |
