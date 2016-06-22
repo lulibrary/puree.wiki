@@ -3,7 +3,7 @@
 - Getting resource metadata
   - [Single](Single resource)
   - [Collection](Collection of resources)
-- Metadata data structures
+- Resource metadata structures
   - [Dataset](Dataset)
   - [Event](Event)
   - [Organisation](Organisation)
