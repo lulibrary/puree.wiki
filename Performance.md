@@ -4,6 +4,7 @@ Figures show how long it takes for the metadata to be fetched from Pure, parsed 
 
 Puree 0.15.0.
 Pure 5.5.1
+
 | Resource     | Qty | Time (secs) |
 |--------------|----:|------------:|
 | Dataset      |   1 |    0.076980 |
