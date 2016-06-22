@@ -1,7 +1,7 @@
-#### Version
+#### Pure Version
 
 ```ruby
-5.5.1
+5.5.1, 5.5.3
 ```
 
 #### Resource metadata
