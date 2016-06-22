@@ -1,6 +1,6 @@
 Figures show how long it takes for the metadata to be fetched from Pure, parsed and made available in hash form.
 
-If your version of Pur&#233;e is less than 0.15.0, it is suggested that you update your version, to get the best performance.
+If your version of Pur&#233;e is less than 0.15.0, you should consider updating your version, to get the best performance.
 
 ---
 
