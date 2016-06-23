@@ -16,4 +16,3 @@
 - [Server](Server)
 - [Download](Download)
 - [Utilities](Utilities)
-- [Institutions](Institutions)
