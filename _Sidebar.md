@@ -10,7 +10,6 @@
   - [Person](Person)
   - [Project](Project)
   - [Publication](Publication)
-  - Publisher
 - [Performance](Performance)
 - [API coverage](API coverage)
 - [Server](Server)
