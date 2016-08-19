@@ -13,7 +13,7 @@ metadata =  c.find limit:          50,            # optional, default 20, no max
 
 ```
 
-Get Resource subtype instances.
+Get instances rather than hashes.
 ```ruby
 instances: true
 ```
