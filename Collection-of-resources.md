@@ -13,9 +13,9 @@ metadata =  c.find limit:          50,            # optional, default 20, no max
 
 ```
 
-Get instances rather than hashes.
+Get an array of instances rather than an array of hashes.
 ```ruby
-instances: true
+instance: true
 ```
 
 Get just the UUIDs.
