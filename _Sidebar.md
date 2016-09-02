@@ -1,5 +1,5 @@
 - [Home](Home)
-[//]: - [Configuration](Configuration)
+[comment]: - [Configuration](Configuration)
 - Getting resource metadata
   - [Single](Single resource)
   - [Collection](Collection of resources)
