@@ -1,4 +1,4 @@
-#### Convert date to ISO 8601 format
+Convert date to ISO 8601 format
 
 ```ruby
 Puree::Date.iso d.available
