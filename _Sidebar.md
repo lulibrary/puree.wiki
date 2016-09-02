@@ -1,5 +1,6 @@
 - [Home](Home)
-[comment]: - [Configuration](Configuration)
+<!---
+- [Configuration](Configuration)
 - Getting resource metadata
   - [Single](Single resource)
   - [Collection](Collection of resources)
@@ -15,3 +16,4 @@
 - [Server](Server)
 - [Download](Download)
 - [Utilities](Utilities)
+-->
