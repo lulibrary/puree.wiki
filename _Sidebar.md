@@ -1,4 +1,4 @@
-- [] Bla
+- [#] (1)
 [](- [Home](Home))
 [](- [Configuration](Configuration))
 [](- Getting resource metadata)
